@@ -1,17 +1,17 @@
-# Hi, I'm Lingani Lemu 
+# Hi, I'm Lingani Lemu
 
 I'm a **Data Science and Informatics student at Midlands State University**, interested in using data, programming, and machine learning to solve practical problems.
 
 I enjoy exploring datasets, building predictive models, and turning analytical results into useful insights and interactive tools.
 
-## 🔧 Technical interests
+## Technical interests
 
 - **Programming:** Python, R (currently developing my skills)
 - **Data analysis:** pandas, data cleaning, exploratory data analysis
 - **Machine learning:** scikit-learn, classification, model evaluation
 - **Other interests:** data visualisation, predictive analytics, and interactive dashboards
 
-## 🚀 Featured project
+## Featured project
 
 ### [Cricket ODI Prediction](https://github.com/linganilibang/Cricket-ODI-Prediction)
 
@@ -24,13 +24,13 @@ A machine-learning project that explores men's One Day International cricket mat
 - Compares Logistic Regression and Gradient Boosting models.
 - Includes prediction and exploratory features, with an emphasis on evaluating model performance and understanding limitations.
 
-## 🌱 Currently learning
+## Currently learning
 
 - Strengthening my Python and R programming skills.
 - Improving my statistical analysis and machine-learning workflow.
 - Building practical data science projects and portfolio experience.
 
-## 🤝 Open to
+## Open to
 
 - Data Science and Data Analysis opportunities
 - IT-related work-related learning and industrial attachment
