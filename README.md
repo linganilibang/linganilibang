@@ -1,4 +1,4 @@
-# Hi, I'm Lingani Lemu 👋
+# Hi, I'm Lingani Lemu 
 
 I'm a **Data Science and Informatics student at Midlands State University**, interested in using data, programming, and machine learning to solve practical problems.
 
