@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Lingani Lemu 👋
 
-<!--
-**linganilibang/linganilibang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Data Science and Informatics student at Midlands State University**, interested in using data, programming, and machine learning to solve practical problems.
 
-Here are some ideas to get you started:
+I enjoy exploring datasets, building predictive models, and turning analytical results into useful insights and interactive tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Technical interests
+
+- **Programming:** Python, R (currently developing my skills)
+- **Data analysis:** pandas, data cleaning, exploratory data analysis
+- **Machine learning:** scikit-learn, classification, model evaluation
+- **Other interests:** data visualisation, predictive analytics, and interactive dashboards
+
+## 🚀 Featured project
+
+### [Cricket ODI Prediction](https://github.com/linganilibang/Cricket-ODI-Prediction)
+
+A machine-learning project that explores men's One Day International cricket match outcomes.
+
+- Analyses historical ODI match data.
+- Uses features such as Elo ratings, recent form, home advantage, venue, squad experience, and toss information.
+- Compares Logistic Regression and Gradient Boosting models.
+- Includes prediction and exploratory features, with an emphasis on evaluating model performance and understanding limitations.
+
+## 🌱 Currently learning
+
+- Strengthening my Python and R programming skills.
+- Improving my statistical analysis and machine-learning workflow.
+- Building practical data science projects and portfolio experience.
+
+## 🤝 Open to
+
+- Data Science and Data Analysis opportunities
+- IT-related work-related learning and industrial attachment
+- Collaborative projects involving Python, analytics, and machine learning
+
+---
+
+*I'm building my skills one project at a time. Thanks for visiting my profile!*
