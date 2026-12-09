@@ -15,6 +15,8 @@ I enjoy exploring datasets, building predictive models, and turning analytical r
 
 ### [Cricket ODI Prediction](https://github.com/linganilibang/Cricket-ODI-Prediction)
 
+[Explore the project dashboard source](https://github.com/linganilibang/Cricket-ODI-Prediction/blob/main/odi_dashboard.html) · [Read the full project documentation](https://github.com/linganilibang/Cricket-ODI-Prediction#readme)
+
 A machine-learning project that explores men's One Day International cricket match outcomes.
 
 - Analyses historical ODI match data.
